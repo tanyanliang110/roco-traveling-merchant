@@ -2,22 +2,37 @@
   "code": 200,
   "message": "success",
   "data": {
-    "on_sale_count": 1,
+    "on_sale_count": 2,
     "products": [
       {
-        "name": "神奇的蛋",
-        "price": "36000",
-        "limit": "限购5",
-        "category": "精灵蛋",
-        "desc": "蕴含着难以捉摸的魔力，不知道可以孵化出哪种精灵。",
-        "image_url": "//img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_5390e1a946446e64d929ad89a3ad3eed.png",
+        "name": "普通粉尘",
+        "price": "500",
+        "limit": "限购100",
+        "category": "炼金材料",
+        "desc": "常见的炼金材料，蕴含少量普通系魔法，是合成技能石的主要触媒。",
+        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/f/f6/ls7hsygs9epizddf1xo4q9b2iu1dduu.png/100px-100127.png",
         "is_on_sale": true,
         "has_ended": false,
         "is_upcoming": false,
-        "remain": "00:07:29",
-        "slot_label": "08:00-12:00",
-        "start_at": 1796083200,
-        "end_at": 1796097600
+        "remain": "03:57:38",
+        "slot_label": "12:00-16:00",
+        "start_at": 1796097600,
+        "end_at": 1796112000
+      },
+      {
+        "name": "普通血脉秘药",
+        "price": "16w",
+        "limit": "限购3",
+        "category": "血脉修改道具",
+        "desc": "能唤醒血脉力量的远古秘药，使精灵获得普通系血脉。 “一段失落的秘密将被重拾。”",
+        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/a/a8/lx9q220586a1qpy109sy34ghfgtrs6w.png/100px-Xuemai_putong.png",
+        "is_on_sale": true,
+        "has_ended": false,
+        "is_upcoming": false,
+        "remain": "03:57:38",
+        "slot_label": "12:00-16:00",
+        "start_at": 1796097600,
+        "end_at": 1796112000
       }
     ],
     "time_slots": [
@@ -34,6 +49,6 @@
         "label": "20:00-24:00"
       }
     ],
-    "updated_at": "2026-12-01 11:52:30"
+    "updated_at": "2026-12-01 12:02:21"
   }
 }
