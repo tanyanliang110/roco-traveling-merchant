@@ -2,8 +2,23 @@
   "code": 200,
   "message": "success",
   "data": {
-    "on_sale_count": 1,
+    "on_sale_count": 2,
     "products": [
+      {
+        "name": "魔力果",
+        "price": "6000",
+        "limit": "限购20",
+        "category": "精灵喂养材料",
+        "desc": "不太常见的果实，精灵食用后获得能力提升。 “精灵食物营养科的研究总是不见进展，这么多年了精灵还在吃果子。”",
+        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png",
+        "is_on_sale": true,
+        "has_ended": false,
+        "is_upcoming": false,
+        "remain": "03:57:43",
+        "slot_label": "20:00-24:00",
+        "start_at": 1796299200,
+        "end_at": 1796313600
+      },
       {
         "name": "黄石榴石",
         "price": "1000",
@@ -14,10 +29,10 @@
         "is_on_sale": true,
         "has_ended": false,
         "is_upcoming": false,
-        "remain": "00:07:31",
-        "slot_label": "16:00-20:00",
-        "start_at": 1796284800,
-        "end_at": 1796299200
+        "remain": "03:57:43",
+        "slot_label": "20:00-24:00",
+        "start_at": 1796299200,
+        "end_at": 1796313600
       }
     ],
     "time_slots": [
@@ -34,6 +49,6 @@
         "label": "20:00-24:00"
       }
     ],
-    "updated_at": "2026-12-03 19:52:28"
+    "updated_at": "2026-12-03 20:02:16"
   }
 }
