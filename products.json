@@ -27,7 +27,7 @@
         "is_on_sale": true,
         "has_ended": false,
         "is_upcoming": false,
-        "remain": "03:46:49",
+        "remain": "03:36:47",
         "slot_label": "16:00-20:00",
         "start_at": 1796630400,
         "end_at": 1796644800
@@ -125,6 +125,6 @@
     ],
     "on_sale_count": 1,
     "total_count": 7,
-    "updated_at": "2026-12-07 16:13:10"
+    "updated_at": "2026-12-07 16:23:12"
   }
 }
