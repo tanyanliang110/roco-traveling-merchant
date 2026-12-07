@@ -2,39 +2,8 @@
   "code": 200,
   "message": "success",
   "data": {
-    "on_sale_count": 2,
-    "products": [
-      {
-        "name": "机械粉尘",
-        "price": "500",
-        "limit": "限购100",
-        "category": "炼金材料",
-        "desc": "常见的炼金材料，蕴含少量机械系魔法，是合成技能石的主要触媒。",
-        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/1/1c/lcsenwszmlkz002ai6du9f32tbfpi19.png/100px-100138.png",
-        "is_on_sale": true,
-        "has_ended": false,
-        "is_upcoming": false,
-        "remain": "00:07:18",
-        "slot_label": "20:00-24:00",
-        "start_at": 1796644800,
-        "end_at": 1796659200
-      },
-      {
-        "name": "神奇的蛋",
-        "price": "36000",
-        "limit": "限购5",
-        "category": "精灵蛋",
-        "desc": "蕴含着难以捉摸的魔力，不知道可以孵化出哪种精灵。",
-        "image_url": "//img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_5390e1a946446e64d929ad89a3ad3eed.png",
-        "is_on_sale": true,
-        "has_ended": false,
-        "is_upcoming": false,
-        "remain": "00:07:18",
-        "slot_label": "20:00-24:00",
-        "start_at": 1796644800,
-        "end_at": 1796659200
-      }
-    ],
+    "on_sale_count": 0,
+    "products": [],
     "time_slots": [
       {
         "label": "08:00-12:00"
@@ -49,6 +18,6 @@
         "label": "20:00-24:00"
       }
     ],
-    "updated_at": "2026-12-07 23:52:41"
+    "updated_at": "2026-12-08 03:54:26"
   }
 }
