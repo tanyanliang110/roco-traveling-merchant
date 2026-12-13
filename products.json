@@ -18,19 +18,19 @@
     ],
     "products": [
       {
-        "name": "国王球",
-        "price": "16w",
-        "limit": "限购3",
-        "category": "咕噜球",
-        "desc": "昂贵且好用的咕噜球，能十分轻易地捕捉精灵，并能提升精灵的天分。 曾经专供贵族使用，制作方法不明。",
-        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/2/2e/jygbfxpdbup5weqy4zaqnyaw2fcfyrq.png/100px-100255.png",
+        "name": "淘沙球",
+        "price": "3000",
+        "limit": "限购100",
+        "category": "特制咕噜球",
+        "desc": "更适合用来捕捉地系、虫系的精灵。 沉重的球，没法扔太远。",
+        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/8/81/7pzswfbn9l7hip6ptdg7f2mo341ztui.png/100px-Img_shaliqiu.png",
         "is_on_sale": true,
         "has_ended": false,
         "is_upcoming": false,
-        "remain": "00:06:50",
-        "slot_label": "16:00-20:00",
-        "start_at": 1797148800,
-        "end_at": 1797163200
+        "remain": "03:56:48",
+        "slot_label": "20:00-24:00",
+        "start_at": 1797163200,
+        "end_at": 1797177600
       },
       {
         "name": "紫莲刚玉",
@@ -42,22 +42,7 @@
         "is_on_sale": true,
         "has_ended": false,
         "is_upcoming": false,
-        "remain": "00:06:50",
-        "slot_label": "16:00-20:00",
-        "start_at": 1797148800,
-        "end_at": 1797163200
-      },
-      {
-        "name": "淘沙球",
-        "price": "3000",
-        "limit": "限购100",
-        "category": "特制咕噜球",
-        "desc": "更适合用来捕捉地系、虫系的精灵。 沉重的球，没法扔太远。",
-        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/8/81/7pzswfbn9l7hip6ptdg7f2mo341ztui.png/100px-Img_shaliqiu.png",
-        "is_on_sale": false,
-        "has_ended": false,
-        "is_upcoming": true,
-        "remain": "",
+        "remain": "03:56:48",
         "slot_label": "20:00-24:00",
         "start_at": 1797163200,
         "end_at": 1797177600
@@ -69,10 +54,10 @@
         "category": "特制咕噜球",
         "desc": "更适合用来捕捉水系、翼系精灵。 轻快的球，能直线飞跃很远的距离。",
         "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/4/4b/60uvwzet0brdqlhtoa89domccpbo4hr.png/100px-Img_wangdiuqiu.png",
-        "is_on_sale": false,
+        "is_on_sale": true,
         "has_ended": false,
-        "is_upcoming": true,
-        "remain": "",
+        "is_upcoming": false,
+        "remain": "03:56:48",
         "slot_label": "20:00-24:00",
         "start_at": 1797163200,
         "end_at": 1797177600
@@ -106,10 +91,40 @@
         "slot_label": "12:00-16:00",
         "start_at": 1797134400,
         "end_at": 1797148800
+      },
+      {
+        "name": "国王球",
+        "price": "16w",
+        "limit": "限购3",
+        "category": "咕噜球",
+        "desc": "昂贵且好用的咕噜球，能十分轻易地捕捉精灵，并能提升精灵的天分。 曾经专供贵族使用，制作方法不明。",
+        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/2/2e/jygbfxpdbup5weqy4zaqnyaw2fcfyrq.png/100px-100255.png",
+        "is_on_sale": false,
+        "has_ended": true,
+        "is_upcoming": false,
+        "remain": "",
+        "slot_label": "16:00-20:00",
+        "start_at": 1797148800,
+        "end_at": 1797163200
+      },
+      {
+        "name": "紫莲刚玉",
+        "price": "1000",
+        "limit": "限购100",
+        "category": "炼金材料",
+        "desc": "比较常用的炼金材料，可以用来合成咕噜球和技能石。 紫雀花王朝的贵族相信这是复活与不朽的象征，常常将紫莲刚玉制作成护身符随身携带。",
+        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/9/9c/s7ej54xr4magmv0h0zag15jah6avwlc.png/100px-100682.png",
+        "is_on_sale": false,
+        "has_ended": true,
+        "is_upcoming": false,
+        "remain": "",
+        "slot_label": "16:00-20:00",
+        "start_at": 1797148800,
+        "end_at": 1797163200
       }
     ],
-    "on_sale_count": 2,
-    "total_count": 6,
-    "updated_at": "2026-12-13 19:53:09"
+    "on_sale_count": 3,
+    "total_count": 7,
+    "updated_at": "2026-12-13 20:03:11"
   }
 }
