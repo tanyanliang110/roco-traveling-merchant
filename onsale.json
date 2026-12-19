@@ -14,7 +14,7 @@
         "is_on_sale": true,
         "has_ended": false,
         "is_upcoming": false,
-        "remain": "01:27:32",
+        "remain": "01:17:36",
         "slot_label": "20:00-24:00",
         "start_at": 1797681600,
         "end_at": 1797696000
@@ -29,7 +29,7 @@
         "is_on_sale": true,
         "has_ended": false,
         "is_upcoming": false,
-        "remain": "01:27:32",
+        "remain": "01:17:36",
         "slot_label": "20:00-24:00",
         "start_at": 1797681600,
         "end_at": 1797696000
@@ -44,7 +44,7 @@
         "is_on_sale": true,
         "has_ended": false,
         "is_upcoming": false,
-        "remain": "01:27:32",
+        "remain": "01:17:36",
         "slot_label": "20:00-24:00",
         "start_at": 1797681600,
         "end_at": 1797696000
@@ -64,6 +64,6 @@
         "label": "20:00-24:00"
       }
     ],
-    "updated_at": "2026-12-19 22:32:27"
+    "updated_at": "2026-12-19 22:42:23"
   }
 }
