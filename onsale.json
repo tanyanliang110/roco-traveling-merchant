@@ -5,34 +5,19 @@
     "on_sale_count": 3,
     "products": [
       {
-        "name": "火系血脉秘药",
+        "name": "电系血脉秘药",
         "price": "16w",
         "limit": "限购3",
         "category": "血脉修改道具",
-        "desc": "能唤醒血脉力量的远古秘药，使精灵获得火系血脉。 “一段失落的秘密将被重拾。”",
-        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/5/58/qcen9i07u68symzdrga5qcli2wq6ws3.png/100px-Xuemai_huo.png",
+        "desc": "能唤醒血脉力量的远古秘药，使精灵获得电系血脉。 “一段失落的秘密将被重拾。”",
+        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/a/a3/2n9fch8izmb6cw93rlw6ww4i7p6kotq.png/100px-Xuemai_dian.png",
         "is_on_sale": true,
         "has_ended": false,
         "is_upcoming": false,
-        "remain": "00:07:32",
-        "slot_label": "08:00-12:00",
-        "start_at": 1798156800,
-        "end_at": 1798171200
-      },
-      {
-        "name": "蓝晶碧玺",
-        "price": "1000",
-        "limit": "限购100",
-        "category": "炼金材料",
-        "desc": "比较常用的炼金材料，可以用来合成咕噜球和技能石。 某些晶石蜗会产出珍贵的粉蓝色碧玺，为此商人翻着花样研究晶石蜗的食谱喜好。",
-        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/c/c5/k8wzdzechd88qs9bxuvcnyg0pv4tzl4.png/100px-100681.png",
-        "is_on_sale": true,
-        "has_ended": false,
-        "is_upcoming": false,
-        "remain": "00:07:32",
-        "slot_label": "08:00-12:00",
-        "start_at": 1798156800,
-        "end_at": 1798171200
+        "remain": "03:57:36",
+        "slot_label": "12:00-16:00",
+        "start_at": 1798171200,
+        "end_at": 1798185600
       },
       {
         "name": "魔力果",
@@ -44,10 +29,25 @@
         "is_on_sale": true,
         "has_ended": false,
         "is_upcoming": false,
-        "remain": "00:07:32",
-        "slot_label": "08:00-12:00",
-        "start_at": 1798156800,
-        "end_at": 1798171200
+        "remain": "03:57:36",
+        "slot_label": "12:00-16:00",
+        "start_at": 1798171200,
+        "end_at": 1798185600
+      },
+      {
+        "name": "黄石榴石",
+        "price": "1000",
+        "limit": "限购100",
+        "category": "炼金材料",
+        "desc": "比较常用的炼金材料，可以用来合成咕噜球和技能石。 特殊的晶体排列解构，精灵打喷嚏可能会令这种晶体发生爆炸。",
+        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/f/f3/c5x5f0lgk33ly801m8w1n9aod8ny4sh.png/100px-100683.png",
+        "is_on_sale": true,
+        "has_ended": false,
+        "is_upcoming": false,
+        "remain": "03:57:36",
+        "slot_label": "12:00-16:00",
+        "start_at": 1798171200,
+        "end_at": 1798185600
       }
     ],
     "time_slots": [
@@ -64,6 +64,6 @@
         "label": "20:00-24:00"
       }
     ],
-    "updated_at": "2026-12-25 11:52:27"
+    "updated_at": "2026-12-25 12:02:23"
   }
 }
