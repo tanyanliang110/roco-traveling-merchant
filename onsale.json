@@ -2,84 +2,8 @@
   "code": 200,
   "message": "success",
   "data": {
-    "on_sale_count": 5,
-    "products": [
-      {
-        "name": "好战球",
-        "price": "3000",
-        "limit": "限购100",
-        "category": "特制咕噜球",
-        "desc": "更适合用来捕捉武系、龙系的精灵。 好斗的球，攻击中的精灵会被吸引。",
-        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/7/79/kdfs6bmfy54gk7ak70arjxug91zv1z5.png/100px-Img_lumangqiu.png",
-        "is_on_sale": true,
-        "has_ended": false,
-        "is_upcoming": false,
-        "remain": "00:07:31",
-        "slot_label": "20:00-24:00",
-        "start_at": 1798200000,
-        "end_at": 1798214400
-      },
-      {
-        "name": "武系粉尘",
-        "price": "500",
-        "limit": "限购100",
-        "category": "炼金材料",
-        "desc": "常见的炼金材料，蕴含少量武系魔法，是合成技能石的主要触媒。",
-        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/2/23/su3uy9wfjwvx3ifjaia3l88j2kjr5mg.png/100px-100135.png",
-        "is_on_sale": true,
-        "has_ended": false,
-        "is_upcoming": false,
-        "remain": "00:07:31",
-        "slot_label": "20:00-24:00",
-        "start_at": 1798200000,
-        "end_at": 1798214400
-      },
-      {
-        "name": "神奇的蛋",
-        "price": "36000",
-        "limit": "限购5",
-        "category": "精灵蛋",
-        "desc": "蕴含着难以捉摸的魔力，不知道可以孵化出哪种精灵。",
-        "image_url": "//img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_5390e1a946446e64d929ad89a3ad3eed.png",
-        "is_on_sale": true,
-        "has_ended": false,
-        "is_upcoming": false,
-        "remain": "00:07:31",
-        "slot_label": "20:00-24:00",
-        "start_at": 1798200000,
-        "end_at": 1798214400
-      },
-      {
-        "name": "网兜球",
-        "price": "3000",
-        "limit": "限购100",
-        "category": "特制咕噜球",
-        "desc": "更适合用来捕捉水系、翼系精灵。 轻快的球，能直线飞跃很远的距离。",
-        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/4/4b/60uvwzet0brdqlhtoa89domccpbo4hr.png/100px-Img_wangdiuqiu.png",
-        "is_on_sale": true,
-        "has_ended": false,
-        "is_upcoming": false,
-        "remain": "00:07:31",
-        "slot_label": "20:00-24:00",
-        "start_at": 1798200000,
-        "end_at": 1798214400
-      },
-      {
-        "name": "翼系粉尘",
-        "price": "500",
-        "limit": "限购100",
-        "category": "炼金材料",
-        "desc": "常见的炼金材料，蕴含少量翼系魔法，是合成技能石的主要触媒。",
-        "image_url": "https://patchwiki.biligame.com/images/rocom/thumb/3/35/5mp1ohcm72pgsxax5kq3x1aophw3lh0.png/100px-100136.png",
-        "is_on_sale": true,
-        "has_ended": false,
-        "is_upcoming": false,
-        "remain": "00:07:31",
-        "slot_label": "20:00-24:00",
-        "start_at": 1798200000,
-        "end_at": 1798214400
-      }
-    ],
+    "on_sale_count": 0,
+    "products": [],
     "time_slots": [
       {
         "label": "08:00-12:00"
@@ -94,6 +18,6 @@
         "label": "20:00-24:00"
       }
     ],
-    "updated_at": "2026-12-25 23:52:28"
+    "updated_at": "2026-12-26 01:57:38"
   }
 }
